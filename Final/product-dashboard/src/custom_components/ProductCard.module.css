@@ -1,0 +1,16 @@
+.card {
+    border: 1px solid var(--card-border);
+    padding: var(--card-padding);
+    border-radius: var(--card-radius);
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.name {
+    font-size: var(--card-title-size);
+    font-weight: bold;
+}
+
+.link {
+    color: var(--link-color);
+    text-decoration: underline;
+}
